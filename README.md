@@ -13,7 +13,7 @@ frontend (Next.js/Nuxt.js/Angular) и backend (Python/Node.js/PHP), веду ф�
 ## Опыт
 
 - **[Lolly](https://lolly.com)** — Fullstack developer · платформа инфлюенс-маркетинга
-- **Expert Law** — Fullstack developer · сайты юрфирмы по жилищным искам
+- **[Expert Law](https://www.expertlaw.co.uk)** — Fullstack developer · ad-tech интеграции и атрибуция для юрфирмы
 - **[Allsource](https://allsourcedata.io)** — Fullstack developer · data-платформа для рекламных аудиторий
 
 ---
