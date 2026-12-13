@@ -23,8 +23,8 @@ frontend (Next.js/Nuxt.js/Angular) и backend (Python/Node.js/PHP), веду ф�
 | Проект | Описание | Стек |
 |--------|----------|------|
 | [drill](https://github.com/stanis1avs/drill) | Тренажёр инженерных знаний: 1 600+ тем на русском и английском, вопросы от LLM, интервальное повторение | FastAPI, PostgreSQL/pgvector, Flutter, Ollama |
-| [llmTranslyator](https://github.com/stanis1avs/llmTranslyator) | Тренажёр рабочего английского: карта фраз по узкой теме, разбор, пересказ, повтор | FastAPI, Vue, локальная LLM |
-| [Baseline](https://github.com/stanis1avs/health_monitoring_mobile) | Данные Galaxy Watch, умных весов и Samsung Health — в выводы о сне, питании и тренировках; всё локально | Kotlin, Jetpack Compose, Health Connect |
+| [llmTranslyator](https://github.com/stanis1avs/llmTranslyator) | Тренажёр рабочего английского: карта фраз по узкой теме, разбор, пересказ, повтор | FastAPI, Vue, Ollama |
+| [Baseline](https://github.com/stanis1avs/health_monitoring_mobile) | Данные смарт-часов, умных весов и Samsung Health — в выводы о сне, питании и тренировках | Kotlin, Jetpack Compose, Health Connect |
 | [HomeMonitoring](https://github.com/stanis1avs/home-monitoring) | Мониторинг домашнего сервера со своим Go-ботом: алерты и управление контейнерами из Telegram | Go, Prometheus, Alertmanager, Grafana, Docker API |
 | [Marketplace](https://github.com/stanis1avs/marketplace_backend) | Маркетплейс с парсингом и ML-рекомендациями товаров | Next.js, Django, PostgreSQL, Celery, TensorFlow |
 | [Delivery](https://github.com/stanis1avs/delivery_backend) | Раздача заказов курьерам с авторасчётом маршрутов и Telegram-ботом | Nuxt.js, Express, PostgreSQL, PostGIS, OSRM |
