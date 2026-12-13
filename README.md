@@ -1,10 +1,10 @@
 ### Hi there 👋
 
-Fullstack-инженер с 2.5 годами коммерческого опыта. Работаю в мультистеке:
-frontend (Next.js/Nuxt.js/Angular) и backend (Node.js/Python/PHP)
+Fullstack-инженер с 3 годами коммерческого опыта. Работаю в мультистеке:
+frontend (Next.js/Nuxt.js/Angular) и backend (Python/Node.js/PHP), веду фичи
+от роадмапа до выкладки.
 
-Разрабатываю продакшн-системы, строю pet-проекты.
-Решаю алгозадачи на [Coderun](https://coderun.yandex.ru).
+Разрабатываю продакшн-системы, строю свои коммерческие продукты и pet-проекты.
 
 📬 [Telegram](https://t.me/stan1slavs) · 📧 stanislav-zabrodin@outlook.com
 
@@ -13,6 +13,7 @@ frontend (Next.js/Nuxt.js/Angular) и backend (Node.js/Python/PHP)
 ## Опыт
 
 - **[Lolly](https://lolly.com)** — Fullstack developer · платформа инфлюенс-маркетинга
+- **Expert Law** — Fullstack developer · сайты юрфирмы по жилищным искам
 - **[Allsource](https://allsourcedata.io)** — Fullstack developer · data-платформа для рекламных аудиторий
 
 ---
@@ -21,28 +22,31 @@ frontend (Next.js/Nuxt.js/Angular) и backend (Node.js/Python/PHP)
 
 | Проект | Описание | Стек |
 |--------|----------|------|
-| [Organizer](https://github.com/stanis1avs/organizer_backend) | Умный органайзер сообщений с семантическим поиском по эмбеддингам | JS, Node.js, Cassandra, Qdrant, OpenSearch, FastAPI |
-| [Delivery](https://github.com/stanis1avs/delivery_backend) | Приложение для курьеров с авторасчётом маршрутов и Telegram-ботом | Nuxt.js, Express, PostgreSQL, Redis, PostGIS, OSRM |
-| [HotelBooking](https://github.com/stanis1avs/hotelBooking_fullstack) | Бронирование отелей: три роли, поиск по датам и удобствам, дашборд менеджера с динамикой | Angular, NgRx, NestJS, MongoDB, GraphQL, Socket.IO |
-| [LlmTranslyator](https://github.com/stanis1avs/llm_translyator-TEMPLATE) | Тренажёр разговорного английского на локальном LLM с распознаванием речи | Nuxt.js, FastAPI, Ollama/qwen2.5, Whisper, WebSockets |
-| [Marketplace](https://github.com/stanis1avs/marketplace_backend) | Маркетплейс с парсингом и ML-рекомендациями товаров | Next.js, Redux, Django, PostgreSQL, Celery, Redis, TensorFlow, Webauthn  |
-| [deblur_ml](https://github.com/stanis1avs/deblur_ml) | Нейросеть для устранения размытия изображений через оценку PSF | Python, PyTorch, CUDA, OpenCV |
-| [HomeMonitoring](https://github.com/stanis1avs/home_monitoring) | Self-hosted мониторинг домашнего сервера со своим Go-ботом: алерты и управление Docker-контейнерами из Telegram | Go, Prometheus, Alertmanager, Grafana, Docker API |
+| [drill](https://github.com/stanis1avs/drill) | Тренажёр инженерных знаний: 1 600+ тем на русском и английском, вопросы от LLM, интервальное повторение | FastAPI, PostgreSQL/pgvector, Flutter, Ollama |
+| [llmTranslyator](https://github.com/stanis1avs/llmTranslyator) | Тренажёр рабочего английского: карта фраз по узкой теме, разбор, пересказ, повтор | FastAPI, Vue, локальная LLM |
+| [Baseline](https://github.com/stanis1avs/health_monitoring_mobile) | Данные Galaxy Watch, умных весов и Samsung Health — в выводы о сне, питании и тренировках; всё локально | Kotlin, Jetpack Compose, Health Connect |
+| [HomeMonitoring](https://github.com/stanis1avs/home-monitoring) | Мониторинг домашнего сервера со своим Go-ботом: алерты и управление контейнерами из Telegram | Go, Prometheus, Alertmanager, Grafana, Docker API |
+| [Marketplace](https://github.com/stanis1avs/marketplace_backend) | Маркетплейс с парсингом и ML-рекомендациями товаров | Next.js, Django, PostgreSQL, Celery, TensorFlow |
+| [Delivery](https://github.com/stanis1avs/delivery_backend) | Раздача заказов курьерам с авторасчётом маршрутов и Telegram-ботом | Nuxt.js, Express, PostgreSQL, PostGIS, OSRM |
+| [HotelBooking](https://github.com/stanis1avs/hotelBooking_fullstack) | Бронирование отелей: три роли, поиск по датам и удобствам, дашборд менеджера | Angular, NgRx, NestJS, MongoDB, GraphQL |
+| [Organizer](https://github.com/stanis1avs/organizer_backend) | Органайзер сообщений с семантическим поиском по эмбеддингам | Node.js, Cassandra, Qdrant, OpenSearch, FastAPI |
 
 ---
 
 ## Стек
 
-**Core:** TypeScript · JavaScript · Python · PHP
+**Core:** TypeScript · Python · JavaScript · Go · PHP
 
 **Frontend:** Next.js · React · Angular · Nuxt.js · TailwindCSS · MUI
 
-**Backend:** Node.js · NestJS · FastAPI · Express · Django
+**Backend:** FastAPI · Node.js · NestJS · Express · Django
 
-**Data:** PostgreSQL · MongoDB · ClickHouse · Redis · Qdrant · OpenSearch
+**Mobile:** Flutter · Kotlin
 
-**Infra:** Docker · RabbitMQ
+**Data:** PostgreSQL · ClickHouse · MongoDB · Redis · Elasticsearch · Qdrant
 
-**ML/AI:** PyTorch · NumPy
+**Infra:** Docker · RabbitMQ · Prometheus · Grafana · CI/CD
+
+**AI/ML:** LLM tool calling · Claude Code · MCP · Ollama · PyTorch · TensorFlow
 
 ---
